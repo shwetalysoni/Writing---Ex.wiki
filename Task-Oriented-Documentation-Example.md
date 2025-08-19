@@ -1,3 +1,6 @@
+# Table of Contents
+1. [Send an email with an attachment](#heading-1)
+
 # Send an email with an attachment
 
 Follow these steps to send an email with a file attached.
