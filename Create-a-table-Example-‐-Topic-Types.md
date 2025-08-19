@@ -1,7 +1,7 @@
 | Topic Type | Description |
 --- | --- |
-| Concept | col text |
-| Task | col text |
-| Reference | col text |
+| Concept | Use it to provide conceptual information, answering the question "What is this?"  |
+| Task | Use it to provide instructional information, answering the question "How to do this?" |
+| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 [shwetaly08@gmail.com](mailto:shwetaly08@gmail.com)
