@@ -1,0 +1,1 @@
+Jira is a project management tool that helps teams plan, track, and deliver work.
